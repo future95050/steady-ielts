@@ -4,6 +4,10 @@
 
 目标总分7，单项不低于6.5；每周二、四、六核心学习，周一、三可选，周五、日休息。开始日期待定，不会自动开始或生成已完成记录。提醒默认北京时间20:30，可更改。
 
+**在线使用：[稳步 IELTS](https://future95050.github.io/steady-ielts/)** · [GitHub源码](https://github.com/future95050/steady-ielts)
+
+iPhone：在Safari打开上方网址 → 分享 → 添加到主屏幕。首次联网缓存后可离线使用，电脑无需保持开机。
+
 ![桌面预览](./desktop-preview.png)
 
 ## 开源许可
